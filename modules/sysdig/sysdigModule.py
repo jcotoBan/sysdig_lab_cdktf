@@ -26,8 +26,8 @@ class SysdigModule(Construct):
             provider=kubernetes_provider,   
         )
 
-        VALUES_REPO_URL = "https://github.com/your-org/your-repo.git"
-        VALUES_REVISION = "main"  # or a tag/commit
+        VALUES_REPO_URL = "https://github.com/jcotoBan/sysdig_lab_cdktf.git"
+        VALUES_REVISION = "main"
 
         self.app = Manifest(
             self, "sysdig_app",
@@ -48,7 +48,7 @@ class SysdigModule(Construct):
                             "targetRevision": "*",
                             "helm": {
                                 "valueFiles": [
-                                    "$values/sysdig/shield_values.yaml"
+                                    "$values/modules/sysdig/shield_values.yaml"
                                 ]
                             },
                         },
