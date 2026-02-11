@@ -1,0 +1,29 @@
+# CDKTF
+cdktf.out/
+cdktf.log
+dist/
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+.python-version
+
+# CDKTF generated imports
+imports/*
+!imports/__init__.py
+
+# Tests
+main-test.py
+
+node_modules/

@@ -1,0 +1,7 @@
+{
+  "dependencies": {
+    "@cdktf/provider-aws": "^21.16.0",
+    "@cdktf/provider-helm": "^12.1.2",
+    "@cdktf/provider-kubernetes": "^12.1.1"
+  }
+}
